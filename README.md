@@ -10,10 +10,15 @@ Basma Ezat
 
 Team members:
 Waad Walid Abdelkader Mady,
+(SWOT_analysis, platforms, Marketing_Campaigns, Recommendations)
 Esraa Yousef Fawzy Alnaggar,
+(SWOT_analysis, Target_audience&Buyer_persona, Brand_TOV)
 Amany Mohamed Mostafa Abozuid,
+(Client_brief, Competitor_Analysis, Budget)
 Samia Elsayed Muhammed Mustafa,
+(SWOT_analysis, KPI's, Content_Calender)
 Mahmoud Saad Mohamed Mahmoud.
+(Goals&Objectives, SWOT_analysis, Content_pillars)
 
 KPI's file:
 https://drive.google.com/file/d/1xXk_wr1h5DZT3erhIJ7MEIglUVLsI3BK/view?usp=drive_link
