@@ -175,7 +175,6 @@ These indicators will help assess campaign effectiveness, identify successful co
 
 Presentation: 
 https://canva.link/rb1ob642bnj7xon
-
 https://drive.google.com/file/d/1AZkNiSm3Mv59PCrY3tWMvY2LIiJvh-ar/view?usp=drive_link
 
 KPI's file:
